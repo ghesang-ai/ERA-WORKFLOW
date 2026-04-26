@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "era-workflow",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/ghesangpratano/GHESANG/ERA-VIBE CODING/era-vibe coding",
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
